@@ -1,4 +1,5 @@
-# tableau-projects on Retail Business Performance Analysis: Sales, Customer, and Product Insights.
+# tableau-projects on Retail Business Performance Analysis: 
+Sales, Customer, and Product Insights.
 
 The project analyzes retail business performance from three main perspectives by transforming raw retail transaction data into meaningfull business insights:
 
